@@ -1,0 +1,5 @@
+# Environment used for all model fitting and analyses (CPU build of PyTorch)
+numpy==1.26.4
+torch==2.6.0+cpu
+# Figure scripts only
+matplotlib==3.11.2
