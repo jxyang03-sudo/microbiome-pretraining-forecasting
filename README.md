@@ -15,7 +15,8 @@ All model fitting ran on CPU nodes of a Slurm cluster with:
 - PyTorch 2.6.0 (CPU build)
 - NumPy 1.26.4
 
-See `requirements.txt`. The figure scripts additionally use Matplotlib (version 3.11.2 was used). The export of the
+See `requirements.txt`. The figure scripts additionally use Matplotlib (version 3.11.2 was used);
+`research_reports/manuscript_v1_20261213/figures_v53/recolor_s5_v53.py` uses PyMuPDF (version 2.2 was used). The export of the
 curatedMetagenomicData resources (`benchmarks/hmp2_extpretrain_v2/export_tables.R`) runs in R with the
 curatedMetagenomicData resources downloaded beforehand.
 
@@ -86,7 +87,7 @@ figures are those of its Supplementary Information, and Supplementary Data are t
 | Fig. 2 | values of Supplementary Table 5 |
 | Figs. 3 and 4 | `research_reports/unified_design_v1_20261129/figure_data_20261210/` (figure data from the downstream audits), `research_reports/manuscript_v1_20261213/figures_v42_data/` |
 | Fig. 5 | `research_reports/manuscript_v1_20261213/figures_v42_data/` (values of Supplementary Table 4) |
-| Fig. 7, Supplementary Data 5 | `benchmarks/paper1_hall_test_v1/` |
+| Fig. 7, Supplementary Data 5 | `benchmarks/paper1_hall_test_v1/` (drawing: `research_reports/manuscript_v1_20261213/hallab_release_20261221/figures.py`) |
 | Supplementary Figs. 1 and 10, Supplementary Data 1 and 2 | `submission/unified_abc_v1_posthoc7/`, `research_reports/unified_design_v1_20261129/strata_figure_20261211/`, `research_reports/manuscript_v1_20261213/figures_v42_data/` |
 | Supplementary Fig. 2 | `research_reports/manuscript_v1_20261213/figures_v35_figS2/` |
 | Supplementary Fig. 4 | `research_reports/manuscript_v1_20261213/figures_v19/` |
@@ -100,6 +101,7 @@ figures are those of its Supplementary Information, and Supplementary Data are t
 | Supplementary Table 8 | `submission/unified_abc_v1_posthoc10/`, `research_reports/unified_design_v1_20261129/table_s10_v2_20261213/` |
 | Supplementary Table 9 | `submission/unified_abc_v1_posthoc11/`, `research_reports/unified_design_v1_20261129/table_s_c_20261213/` |
 | Supplementary Table 10 (pretraining stopping status and downstream set sizes) | `submission/unified_abc_v1_posthoc12/`, `research_reports/unified_design_v1_20261129/table_s_stop_20261213/` |
+| Supplementary Fig. 9 | counts from `research_reports/manuscript_v1_20261213/corpus_counts_20261220/count_corpus.py` (drawing: `research_reports/manuscript_v1_20261213/journal_revision_20261221/art.py`) |
 | Supplementary Tables 12 and 13 | `submission/corpus_table_v1/`, `submission/corpus_table_v2/` |
 | Supplementary Data 1 to 4 | `research_reports/manuscript_v1_20261213/make_additional_files_v*.py`, `submission/feature_map_v1/` |
 | Distances between the pretraining corpora and the cohorts (Methods) | `submission/unified_abc_v1_coverage/` |
@@ -111,8 +113,44 @@ figures, the tables of the manuscript files; these inputs are checked by their S
 The exploratory architecture screen summarized in Supplementary Table 1 and Supplementary Fig. 3 was run with an
 earlier pipeline. Its code is not part of this repository; the scripts that build Supplementary Table 1 and
 Supplementary Fig. 3 from its summaries are included
-(`research_reports/unified_design_v1_20261129/model_screening_table_20261210/`,
-`research_reports/manuscript_v1_20261213/figures_v17/`).
+(`research_reports/unified_design_v1_20261129/model_screening_table_20261210/`;
+Supplementary Fig. 3 is drawn by `research_reports/manuscript_v1_20261213/journal_revision_20261221/art.py`).
+
+## Figures
+
+The figures of the manuscript are the files written to `figures_v66/` by a chain of scripts under
+`research_reports/manuscript_v1_20261213/`. Each script loads or copies the output of the previous one, redraws
+some of the panels and writes a new folder; it does not modify earlier folders. The order is:
+
+1. `figures_v51/make_figs_v51.py`, which draws the data figures from the aggregate results with the earlier scripts in
+   `figures_v17/` to `figures_v42_fig1/`;
+2. `figures_v52/`, `figures_v53/` (including `recolor_s5_v53.py`), `figures_v54/`, `figures_v55/` and `figures_v59/` to
+   `figures_v64/`, which revise layout and colors; `figures_v60/` takes the architecture schematics from
+   `architecture_v1/` and the cohort flowchart from `flowchart_v1/`;
+3. `hallab_release_20261221/figures.py`, which redraws Fig. 1, adds Fig. 7 from the aggregate HallAB_2017 results
+   and writes `figures_v65/`. It takes Supplementary Fig. 5 from the compiled manuscript build, where it is the file
+   `figures_v53/figS5_sampling_timelines.pdf`;
+4. `journal_revision_20261221/art.py`, which redraws Supplementary Figs. 3 and 9 and writes `figures_v66/`.
+
+| Manuscript item | File in `figures_v66/` (PDF and PNG) |
+|---|---|
+| Fig. 1 | `fig1_design` |
+| Fig. 2 | `fig2_learning_curves` |
+| Fig. 3 | `fig3_comparison_A_pct` |
+| Fig. 4 | `fig4_comparison_B_pct` |
+| Fig. 5 | `fig5_linear_references` |
+| Fig. 6 | `fig7_detection_status` |
+| Fig. 7 | `fig8_hallab` |
+| Supplementary Fig. 1 | `figS1_strata_absolute` |
+| Supplementary Fig. 2 | `figS2_next_training_size` |
+| Supplementary Fig. 3 | `figS3_screening` |
+| Supplementary Fig. 4 | `figS4_patient_share` |
+| Supplementary Fig. 5 | `figS5_screening` (copy of `figures_v53/figS5_sampling_timelines`) |
+| Supplementary Fig. 6 | `figS6_hyperimts` |
+| Supplementary Fig. 7 | `figS7_tpatchgnn` |
+| Supplementary Fig. 8 | `figS8_arms` |
+| Supplementary Fig. 9 | `figS9_cohort_feature_flow` |
+| Supplementary Fig. 10 | `fig6_strata_MSK_8` |
 
 ## External validation in HallAB_2017
 
