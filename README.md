@@ -74,41 +74,43 @@ the linear references, which is not included, and reports an error.
 
 ## Where the results in the manuscript come from
 
-Table and figure numbers refer to the Microbiome version of the manuscript.
+Table and figure numbers refer to the Nature Communications version of the manuscript. Supplementary tables and
+figures are those of its Supplementary Information, and Supplementary Data are the separate data files.
 
 | Manuscript item | Code |
 |---|---|
 | Table 1 | `research_reports/unified_design_v1_20261129/table1_20261210/` |
-| Table 2 | `submission/unified_abc_v1_posthoc6/`, `research_reports/unified_design_v1_20261129/table2_20261211/` |
-| Table 3, Tables S3 and S4 | `submission/unified_abc_v1_posthoc6b/`, `research_reports/manuscript_v1_20261213/tables_v35/` |
-| Table 4, Table S13, Figure 6 | `submission/unified_abc_v1_posthoc13/` (detection classes from `submission/unified_abc_v1_detection/`), `research_reports/unified_design_v1_20261129/table_s_four_20261213/`, `research_reports/manuscript_v1_20261213/figures_v42_data/` |
-| Figures 2 and 3 | `research_reports/unified_design_v1_20261129/figure_data_20261210/` (figure data from the downstream audits), `research_reports/manuscript_v1_20261213/figures_v42_data/` |
-| Figure 4 | `research_reports/manuscript_v1_20261213/figures_v42_data/` (values of Table S4) |
-| Figure 5, Figure S1, Tables S6 and S7 | `submission/unified_abc_v1_posthoc7/`, `research_reports/unified_design_v1_20261129/strata_figure_20261211/`, `research_reports/manuscript_v1_20261213/figures_v42_data/` |
-| Figure 1 | `research_reports/manuscript_v1_20261213/figures_v42_fig1/` |
-| Figure S2 | `research_reports/manuscript_v1_20261213/figures_v35_figS2/` |
-| Figure S4 | `research_reports/manuscript_v1_20261213/figures_v19/` |
-| Figure S5 | `research_reports/manuscript_v1_20261213/figures_v20_timeline/` |
-| Figures S6 and S7 | `research_reports/manuscript_v1_20261213/figures_v29_architecture/` |
-| Figure S8 | `research_reports/manuscript_v1_20261213/figures_v36_arms/` |
-| Table S2 | `submission/unified_abc_v1_posthoc8/`, `research_reports/unified_design_v1_20261129/table_s_main_20261212/` |
-| Table S5 | `submission/unified_abc_v1_posthoc6/`, `research_reports/unified_design_v1_20261129/table_s3_s7_s10_20261213/` |
-| Table S8 | `submission/unified_abc_v1_posthoc9/af15.py`, `research_reports/unified_design_v1_20261129/table_s_context_a_20261213/` |
-| Table S9 | `submission/unified_abc_v1_posthoc9/b_context.py`, `research_reports/unified_design_v1_20261129/table_s_context_b_20261213/` |
-| Table S10 | `submission/unified_abc_v1_posthoc10/`, `research_reports/unified_design_v1_20261129/table_s10_v2_20261213/` |
-| Table S11 | `submission/unified_abc_v1_posthoc11/`, `research_reports/unified_design_v1_20261129/table_s_c_20261213/` |
-| Pretraining stopping status and fold sizes | `submission/unified_abc_v1_posthoc12/`, `research_reports/unified_design_v1_20261129/table_s_stop_20261213/` |
-| Distances between the pretraining corpora and the cohorts | `submission/unified_abc_v1_coverage/` |
-| Tables S14 and S15 | `submission/corpus_table_v1/`, `submission/corpus_table_v2/` |
+| Table 2, Supplementary Tables 3 and 4 | `submission/unified_abc_v1_posthoc6b/`, `research_reports/manuscript_v1_20261213/tables_v35/` |
+| Table 3, Supplementary Table 11, Fig. 6 | `submission/unified_abc_v1_posthoc13/` (detection classes from `submission/unified_abc_v1_detection/`), `research_reports/unified_design_v1_20261129/table_s_four_20261213/`, `research_reports/manuscript_v1_20261213/figures_v42_data/` |
+| Fig. 1 | `research_reports/manuscript_v1_20261213/figures_v42_fig1/` |
+| Fig. 2 | values of Supplementary Table 5 |
+| Figs. 3 and 4 | `research_reports/unified_design_v1_20261129/figure_data_20261210/` (figure data from the downstream audits), `research_reports/manuscript_v1_20261213/figures_v42_data/` |
+| Fig. 5 | `research_reports/manuscript_v1_20261213/figures_v42_data/` (values of Supplementary Table 4) |
+| Fig. 7, Supplementary Data 5 | `benchmarks/paper1_hall_test_v1/` |
+| Supplementary Figs. 1 and 10, Supplementary Data 1 and 2 | `submission/unified_abc_v1_posthoc7/`, `research_reports/unified_design_v1_20261129/strata_figure_20261211/`, `research_reports/manuscript_v1_20261213/figures_v42_data/` |
+| Supplementary Fig. 2 | `research_reports/manuscript_v1_20261213/figures_v35_figS2/` |
+| Supplementary Fig. 4 | `research_reports/manuscript_v1_20261213/figures_v19/` |
+| Supplementary Fig. 5 | `research_reports/manuscript_v1_20261213/figures_v20_timeline/` |
+| Supplementary Figs. 6 and 7 | `research_reports/manuscript_v1_20261213/figures_v29_architecture/` |
+| Supplementary Fig. 8 | `research_reports/manuscript_v1_20261213/figures_v36_arms/` |
+| Supplementary Table 2 | `submission/unified_abc_v1_posthoc8/`, `research_reports/unified_design_v1_20261129/table_s_main_20261212/` |
+| Supplementary Table 5 | `submission/unified_abc_v1_posthoc6/`, `research_reports/unified_design_v1_20261129/table_s3_s7_s10_20261213/` |
+| Supplementary Table 6 | `submission/unified_abc_v1_posthoc9/af15.py`, `research_reports/unified_design_v1_20261129/table_s_context_a_20261213/` |
+| Supplementary Table 7 | `submission/unified_abc_v1_posthoc9/b_context.py`, `research_reports/unified_design_v1_20261129/table_s_context_b_20261213/` |
+| Supplementary Table 8 | `submission/unified_abc_v1_posthoc10/`, `research_reports/unified_design_v1_20261129/table_s10_v2_20261213/` |
+| Supplementary Table 9 | `submission/unified_abc_v1_posthoc11/`, `research_reports/unified_design_v1_20261129/table_s_c_20261213/` |
+| Supplementary Table 10 (pretraining stopping status and downstream set sizes) | `submission/unified_abc_v1_posthoc12/`, `research_reports/unified_design_v1_20261129/table_s_stop_20261213/` |
+| Supplementary Tables 12 and 13 | `submission/corpus_table_v1/`, `submission/corpus_table_v2/` |
+| Supplementary Data 1 to 4 | `research_reports/manuscript_v1_20261213/make_additional_files_v*.py`, `submission/feature_map_v1/` |
+| Distances between the pretraining corpora and the cohorts (Methods) | `submission/unified_abc_v1_coverage/` |
 | Candidate participants and studies of the HMP2 pretraining corpus, and pretraining participants without an admissible pair in comparison B (Methods) | `research_reports/manuscript_v1_20261213/corpus_counts_20261220/count_corpus.py` (read-only; run from the repository root with `PYTHONPATH=.`) |
-| Additional files 2 to 5 | `research_reports/manuscript_v1_20261213/make_additional_files_v*.py`, `submission/feature_map_v1/` |
-| External validation in HallAB_2017 (Figure 8, Table S16) | `benchmarks/paper1_hall_test_v1/` |
 
 The table and figure scripts read aggregate results (JSON files written by the analysis packages) and, for some
 figures, the tables of the manuscript files; these inputs are checked by their SHA-256 digests and are not included.
 
-The exploratory architecture screen summarized in Table S1 and Figure S3 was run with an earlier pipeline. Its code
-is not part of this repository; the scripts that build Table S1 and Figure S3 from its summaries are included
+The exploratory architecture screen summarized in Supplementary Table 1 and Supplementary Fig. 3 was run with an
+earlier pipeline. Its code is not part of this repository; the scripts that build Supplementary Table 1 and
+Supplementary Fig. 3 from its summaries are included
 (`research_reports/unified_design_v1_20261129/model_screening_table_20261210/`,
 `research_reports/manuscript_v1_20261213/figures_v17/`).
 
