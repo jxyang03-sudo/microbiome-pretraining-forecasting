@@ -196,6 +196,10 @@ See `PROVENANCE.md` for the origin of the files and the SHA-256 digests of the c
 
 The HyperIMTS and t-PatchGNN implementations are adapted from PyOmniTS (MIT License). See `THIRD_PARTY_NOTICES.md`.
 
+## Authors
+
+Jiongxuan Yang (jyang5@uab.edu) and Nengjun Yi (nyi@uab.edu)
+
 ## License
 
-License information will be added before public release.
+MIT. See `LICENSE`. Third-party code keeps its original license (see `THIRD_PARTY_NOTICES.md`).
