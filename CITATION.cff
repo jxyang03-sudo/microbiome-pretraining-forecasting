@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for: Pretraining deep learning models for gut microbiome forecasting in small longitudinal cohorts"
+authors:
+  - family-names: Yang
+    given-names: Jiongxuan
+    orcid: "https://orcid.org/0009-0009-4137-8636"
+    affiliation: "Department of Biostatistics, School of Public Health, University of Alabama at Birmingham"
+  - family-names: Yi
+    given-names: Nengjun
+    orcid: "https://orcid.org/0000-0001-5857-5868"
+    affiliation: "Department of Biostatistics, School of Public Health, University of Alabama at Birmingham"
+version: "1.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/jxyang03-sudo/microbiome-pretraining-forecasting"
